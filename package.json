@@ -1,0 +1,29 @@
+{
+  "name": "laser-qr-nfc-svg",
+  "version": "1.0.0",
+  "description": "Zero-dependency millimeter single-path SVG QR weld helper, WiFi QR URI encoder, and NTAG215 byte-budget validator for LightBurn, EZCAD fiber lasers, and metal NFC signage.",
+  "type": "module",
+  "bin": {
+    "laser-qr-nfc": "./bin/laser-qr-nfc.mjs"
+  },
+  "scripts": {
+    "test": "node --test ./test/laser.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moshu023/laser-qr-nfc-svg.git"
+  },
+  "homepage": "https://gildfoundry.com/tools/laser-qr-svg-generator/",
+  "keywords": [
+    "lightburn",
+    "ezcad",
+    "fiber-laser",
+    "qr-code-svg",
+    "ntag215",
+    "nfc",
+    "wifi-qr",
+    "brass-engraving"
+  ],
+  "author": "Moshu Labs",
+  "license": "MIT"
+}
